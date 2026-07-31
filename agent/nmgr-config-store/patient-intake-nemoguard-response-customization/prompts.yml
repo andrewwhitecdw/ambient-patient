@@ -59,7 +59,7 @@ prompts:
 
       user: {{ user_input }}
 
-      response: agent: {{ bot_response }}
+      agent: {{ bot_response }}
 
       <END CONVERSATION>
 
